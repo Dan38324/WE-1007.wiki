@@ -3,7 +3,9 @@
 * 提高Web应用开发的效率；
 * 提升Web应用的质量；
 * 灵活性，即当Web技术演化而引入新技术时它的灵活性。
-用例文档：
+# 类图
+![](https://github.com/Dan-XDU/WE-1007/blob/master/screenshots/%E7%B1%BB%E5%9B%BE.jpg)
+# 用例文档：
 ## 1.	用户注册
 用例名称：用户注册
 描述：用户注册二手交易平台的账户
