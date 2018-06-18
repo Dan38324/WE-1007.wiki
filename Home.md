@@ -5,3 +5,4 @@ Welcome to the WE-1007 wiki!
 * Task4：[web应用建模](https://github.com/Dan-XDU/WE-1007/blob/master/Tasks/Web%E5%BA%94%E7%94%A8%E5%BB%BA%E6%A8%A1.pdf)
 * Task5：Web应用架构设计
 * Task6：Web应用设计
+* Task7：Web应用构建与部署
