@@ -3,7 +3,7 @@ Welcome to the WE-1007 wiki!
 * Task2：[WEB项目建议书](https://github.com/Dan-XDU/WE-1007/blob/master/Tasks/Web%E9%A1%B9%E7%9B%AE%E5%BB%BA%E8%AE%AE%E4%B9%A6.pdf)
 * Task3：[Web应用需求规格说明书](https://github.com/Dan-XDU/WE-1007/blob/master/Tasks/Web%E5%BA%94%E7%94%A8%E9%9C%80%E6%B1%82%E8%A7%84%E6%A0%BC%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf)
 * Task4：[web应用建模](https://github.com/Dan-XDU/WE-1007/blob/master/Tasks/Web%E5%BA%94%E7%94%A8%E5%BB%BA%E6%A8%A1.pdf)
-* Task5：Web应用架构设计
+* Task5：[Web应用架构设计](https://github.com/Dan-XDU/WE-1007/blob/master/Tasks/web%E5%BA%94%E7%94%A8%E6%9E%B6%E6%9E%84.pdf)
 * Task6：Web应用设计
 * Task7：Web应用构建与部署
 * Task8: Web应用测试
