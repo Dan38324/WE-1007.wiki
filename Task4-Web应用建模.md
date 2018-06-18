@@ -3,6 +3,17 @@
 * 提高Web应用开发的效率；
 * 提升Web应用的质量；
 * 灵活性，即当Web技术演化而引入新技术时它的灵活性。
+# 超文本建模
+![](https://github.com/Dan-XDU/WE-1007/blob/master/screenshots/%E8%B6%85%E6%96%87%E6%9C%AC%E5%BB%BA%E6%A8%A1.jpg)
+# 活动图
+![](https://github.com/Dan-XDU/WE-1007/blob/master/screenshots/%E6%B4%BB%E5%8A%A8%E5%9B%BE%EF%BC%88%E7%94%A8%E6%88%B7%EF%BC%89.jpg)
+![](https://github.com/Dan-XDU/WE-1007/blob/master/screenshots/%E6%B4%BB%E5%8A%A8%E5%9B%BE%EF%BC%88%E7%AE%A1%E7%90%86%E5%91%98%EF%BC%89.jpg)
+# 状态图
+![](https://github.com/Dan-XDU/WE-1007/blob/master/screenshots/%E7%8A%B6%E6%80%81%E5%9B%BE.jpg)
+# 序列图
+![](https://github.com/Dan-XDU/WE-1007/blob/master/screenshots/%E5%BA%8F%E5%88%97%E5%9B%BE.jpg)
+![](https://github.com/Dan-XDU/WE-1007/blob/master/screenshots/%E5%8F%91%E5%B8%83%E4%BF%A1%E6%81%AF%E7%AE%A1%E7%90%86_%E7%94%A8%E6%88%B7.jpg)
+![](https://github.com/Dan-XDU/WE-1007/blob/master/screenshots/%E5%8F%91%E5%B8%83%E4%BF%A1%E6%81%AF%E7%AE%A1%E7%90%86_%E7%AE%A1%E7%90%86%E5%91%98.jpg)
 # 类图
 ![](https://github.com/Dan-XDU/WE-1007/blob/master/screenshots/%E7%B1%BB%E5%9B%BE.jpg)
 # 用例文档：
