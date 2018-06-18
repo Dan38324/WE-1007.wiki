@@ -6,3 +6,5 @@ Welcome to the WE-1007 wiki!
 * Task5：Web应用架构设计
 * Task6：Web应用设计
 * Task7：Web应用构建与部署
+* Task8: Web应用测试
+* Task9: Web应用运维 
