@@ -7,7 +7,7 @@ Welcome to the WE-1007 wiki!
 * Task4：[web应用建模](https://github.com/Dan-XDU/WE-1007/blob/master/Tasks/Web%E5%BA%94%E7%94%A8%E5%BB%BA%E6%A8%A1.pdf)
 * Task5：[Web应用架构设计](https://github.com/Dan-XDU/WE-1007/blob/master/Tasks/web%E5%BA%94%E7%94%A8%E6%9E%B6%E6%9E%84.pdf)
 * Task6：[Web应用设计](https://github.com/Dan-XDU/WE-1007/blob/master/Tasks/WEB%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1.pdf)
-* Task7：[Web应用构建与部署](http://www.liuxv.com/login)
+* Task7：[Web应用构建与部署](http://www.liuxv.cn/login)
 * Task8：[Web应用测试](https://github.com/Dan-XDU/WE-1007/blob/master/Tasks/web%E5%BA%94%E7%94%A8%E6%B5%8B%E8%AF%95.pdf)
 * Task9：Web应用运维 
 * Task10：
