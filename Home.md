@@ -9,7 +9,7 @@ Welcome to the WE-1007 wiki!
 * Task6：[Web应用设计](https://github.com/Dan-XDU/WE-1007/blob/master/Tasks/WEB%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1.pdf)
 * Task7：[Web应用构建与部署](http://www.liuxv.cn/login)
 * Task8：[Web应用测试](https://github.com/Dan-XDU/WE-1007/blob/master/Tasks/web%E5%BA%94%E7%94%A8%E6%B5%8B%E8%AF%95.pdf)
-* Task9：Web应用运维 
+* Task9：[Web应用运维](https://github.com/Dan-XDU/WE-1007/blob/master/Tasks/Web%E5%BA%94%E7%94%A8%E8%BF%90%E7%BB%B4.pdf) 
 * Task10：code review
-* Task11：Web应用性能和可用性分析
-* Task12：Web应用添加安全性防护策略
+* Task11：[Web应用性能和可用性分析](https://github.com/Dan-XDU/WE-1007/blob/master/Tasks/Web%E5%BA%94%E7%94%A8%E6%80%A7%E8%83%BD%E5%92%8C%E5%8F%AF%E7%94%A8%E6%80%A7%E5%88%86%E6%9E%90.pdf)
+* Task12：[Web应用的安全性防护策略](https://github.com/Dan-XDU/WE-1007/blob/master/Tasks/Web%E5%BA%94%E7%94%A8%E7%9A%84%E5%AE%89%E5%85%A8%E6%80%A7%E9%98%B2%E6%8A%A4%E7%AD%96%E7%95%A5.pdf)
