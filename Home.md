@@ -15,3 +15,4 @@ Welcome to the WE-1007 wiki!
 * Task12：[Web应用的安全性防护策略](https://github.com/Dan-XDU/WE-1007/blob/master/Tasks/Web%E5%BA%94%E7%94%A8%E7%9A%84%E5%AE%89%E5%85%A8%E6%80%A7%E9%98%B2%E6%8A%A4%E7%AD%96%E7%95%A5.pdf)
 # 成员分工情况  
 ![](https://github.com/Dan-XDU/WE-1007/blob/master/screenshots/%E6%88%90%E5%91%98%E5%88%86%E5%B7%A5%E6%83%85%E5%86%B5.png)
+[图片链接](https://github.com/Dan-XDU/WE-1007/blob/master/screenshots/%E6%88%90%E5%91%98%E5%88%86%E5%B7%A5%E6%83%85%E5%86%B5.png)
