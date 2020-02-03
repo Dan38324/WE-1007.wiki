@@ -1,1 +1,1 @@
-![](https://github.com/Dan-XDU/WE-1007/blob/master/screenshots/%E6%88%90%E5%91%98%E4%BF%A1%E6%81%AF.png)
+![](https://github.com/Dan-XDU/WE-1007/blob/master/screenshots/_%E6%88%90%E5%91%98%E5%88%86%E5%B7%A5%E6%83%85%E5%86%B5.png?raw=true)
